@@ -1,0 +1,39 @@
+body{
+    background: white;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    background-color: rgb(137, 137, 224);
+    color: antiquewhite;
+    padding: 20px;
+}
+
+.sidebar h4 {
+    color: aqua;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: aquamarine;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    color: beige;
+}
+
+.main {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
